@@ -1,0 +1,84 @@
+:root {
+  --couleur-primaire: #3498db;
+  --couleur-secondaire: #1a4b84;
+  --fond-clair: #f5f5f5;
+  --texte-couleur: #333;
+  --texte-clair: #fff;
+  --bord-arrondi: 10px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--fond-clair);
+  margin: 0;
+  padding: 20px;
+  color: var(--texte-couleur);
+}
+h1 {
+    text-align: center;
+    color: var(--titre-couleur);
+    margin-bottom: 30px;
+    margin-left: auto;
+    border-bottom: 4px solid var(--couleur-primaire);
+    padding-bottom: 10px;
+}
+.contenu {
+  max-width: 80vw;
+  margin: auto;
+  background: var(--texte-clair);
+  padding: 20px;
+  border-radius: var(--bord-arrondi);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.tâche {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: var(--bord-arrondi);
+  background-color: #ffffff;
+}
+.titre-tâche {
+  color: var(--couleur-secondaire);
+  margin: 0 0 10px;
+}
+.description {
+  margin: 5px 0;
+  color: #555;
+}
+.auteur {
+  font-size: 14px;
+  color: #888;
+}
+.bouton-telecharger {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: var(--couleur-primaire);
+  color: var(--texte-clair);
+  text-decoration: none;
+  border-radius: var(--bord-arrondi);
+  transition: background 0.2s;
+}
+.bouton-telecharger:hover {
+  background-color: #2980b9;
+}
+.conteneur-retour {
+    margin: 30px 0;
+    text-align: left;
+}
+.btn-retour {
+    display: inline-block;
+    background-color: var(--couleur-primaire);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+.btn-retour:hover {
+    background-color: #2980b9;
+}

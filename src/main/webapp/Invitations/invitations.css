@@ -1,0 +1,144 @@
+:root {
+    --couleur-primaire: #1a4b84;
+    --couleur-secondaire: #3498db;
+    --fond-clair: #f5f5f5;
+    --texte-couleur: #333;
+    --texte-clair: #fff;
+    --bord-arrondi: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: var(--fond-clair);
+    color: var(--texte-couleur);
+    line-height: 1.6;
+    padding-bottom: 20px;
+}
+header {
+    background-color: var(--couleur-primaire);
+    color: var(--texte-clair);
+    padding: 50px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+.badge-notifications {
+    background-color: var(--couleur-secondaire);
+    color: var(--texte-clair);
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+.conteneur-invitations {
+    display: grid;
+    padding: 0 20px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+.carte-invitation {
+    background-color: white;
+    border-radius: var(--bord-arrondi);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.carte-invitation:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.entete-invitation {
+    padding: 15px 20px;
+    background-color: var(--couleur-secondaire);
+    color: var(--texte-clair);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.type-invitation {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.date-invitation {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+.contenu-invitation {
+	display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 20px;
+}
+.de-invitation {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.nom-expediteur {
+    font-weight: 600;
+}
+.info-expediteur {
+    font-size: 0.85rem;
+    color: #666;
+}
+.message-invitation {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.actions-invitation {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+.btn {
+    padding: 8px 15px;
+    border-radius: var(--bord-arrondi);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
+.btn.accepter {
+    background-color: #28a745;
+    color: var(--texte-clair);
+}
+.btn.accepter:hover {
+    background-color: #218838;
+}
+.btn.refuser {
+    background-color: #e74c3c;
+    color: var(--texte-clair);
+}
+.btn.refuser:hover {
+    background-color: #c0392b;
+}
+.aucune-invitation {
+    text-align: center;
+    padding: 60px 20px;
+    color: #888;
+    grid-column: 1 / -1;
+}
+.aucune-invitation p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,97 @@
+:root{
+    --bgcouleur: #f5f5f5;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --titre-couleur:#333;
+    --couleur-primaire: #3498db;
+}
+*{
+    margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: var(--bgcouleur);
+    padding: 20px;
+}
+.conteneur {
+    max-width: 60vw;
+    margin: 0 auto;
+    background-color: white;
+    border-radius:15px;
+    box-shadow: var(--box-shadow);
+    padding: 30px;
+}
+h1 {
+    text-align: center;
+    color: var(--titre-couleur);
+    margin-bottom: 30px;
+    border-bottom: 4px solid var(--couleur-primaire);
+    padding-bottom: 10px;
+}
+.infos {
+    margin-bottom: 20px;
+}
+.detail {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+.nom-detail {
+    font-weight: bold;
+    color: #555;
+}
+.valeur-detail {
+    color: #333;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+input,select {
+    width: 100%;padding: 12px;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.bouttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+button{
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.envoyer {
+    background-color: var(--couleur-primaire);
+    color: white;
+}
+.envoyer:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: var(--box-shadow);
+}
+.annuler {
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    background-color: red;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+.annuler:hover{
+    background-color: rgb(240, 55, 55);
+    transform: translateY(-2px);
+    box-shadow: var(--box-shadow);
+}

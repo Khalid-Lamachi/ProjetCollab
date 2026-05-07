@@ -1,0 +1,310 @@
+@charset "UTF-8";
+:root {
+    --couleur-primaire: #1a4b84;
+    --couleur-secondaire: #3498db;
+    --light-bgcol: #f5f5f5;
+    --couleur-text: #333;
+    --light-text: #fff;
+    --border-radius: 10px;       
+}
+* {
+    margin: 0;padding: 0;box-sizing: border-box;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: var(--light-bgcol);
+    color: var(--couleur-text);
+    min-height:100vh;
+    min-width: 100vw;
+}
+.conteneur{
+    width:100%;height: 100vh;
+    display: flex;
+    overflow: hidden;            
+}
+.interieur{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+                                                /* La partie qui contient les styles de la partie menu (la barre en haut) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px 30px;
+}
+                                                /* partie gauche de la barre en haut */
+.partie-gauche {
+    display: flex;
+    align-items: center;
+    width: 35%;
+}
+.btn-menu {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
+    padding: 5px;
+    position: relative;
+    width: 40px;
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 1001;
+}
+.btn-menu span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background-color: var(--couleur-secondaire);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+.btn-menu:hover span {
+    background-color: var(--couleur-primaire);
+}
+.barre-recherche {
+    flex: 1;
+    max-width: 600px;
+    display: flex;
+    margin: 0 60px;
+    position: relative;
+}
+.barre-recherche>form{
+    width: 100%;
+}
+.barre-recherche input {
+    width: 100%;
+    flex: 1;
+    padding: 10px 60px 10px 20px;
+    border: 1px solid lightgray;
+    border-radius: 50px;
+    outline: none;
+    transition: all 0.3 ease;
+}
+.barre-recherche input:focus {
+    border-color: var(--couleur-secondaire);
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+.Rechercher {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s;
+}
+.Rechercher:hover {
+    color: var(--couleur-secondaire);
+}
+.Rechercher svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+                                                    /* partie droite de la barre en haut */
+.partie-droite {
+    display: flex;
+    align-items: center;
+}
+nav {
+    margin-right: 40px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav li {
+    margin-left: 20px;
+}
+nav a {
+    color: var(--couleur-text);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+nav a:hover, nav a.active {
+    color: var(--couleur-secondaire);
+    border-bottom: 2px solid var(--couleur-secondaire);
+}
+.partie-profile {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+.partie-profile a{
+    color: var(--couleur-text);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.partie-profile a:hover{
+    color: var(--couleur-secondaire);
+}
+.partie-profile:hover {
+    background-color: #e8e9e9;
+}
+.photo-profil {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(240, 240, 240);
+    overflow: hidden;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: 2px solid black;
+}
+.photo-profil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+                                                    /* partie menu caché */
+.gauche {
+    width: 20%;
+    background-color: var(--couleur-primaire);
+    color: white;
+    padding: 20px 0;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    position: relative;
+}
+.gauche.fermer {
+    width: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 15px 15px 15px;
+    position: relative;
+}
+.logo::after{
+    content:'';
+    position:absolute;
+    bottom: 0;
+    left: 10%;
+    height: 4px;
+    width: 40%;
+    background-color: gold;
+}
+.logo h1 {
+    font-size: 1.8rem;
+    color: #ecf0f1;
+}
+.logo span {
+    color: gold;
+}
+.menu-dynamique {
+    margin-top: 30px;
+}
+.menu-dynamique ul {
+    list-style: none;
+}
+.menu-dynamique li {
+    margin-bottom: 5px;
+}
+.menu-dynamique a {
+    display: block;
+    padding: 10px 10px 10px 30px;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.menu-dynamique a:hover, .menu-dynamique a.active {
+    background-color: #12345c;
+    border-left: 5px solid gold;
+}
+.deconnecter {
+    position: absolute;
+    bottom: 1%;
+    width: 90%;
+    left:5%;
+    background-color: #cb2d1c;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.deconnecter:hover {
+    background-color: darkred;
+}
+.deconnecter a {
+    color: white;
+    text-decoration: none;
+    width: 100%;
+    text-align: center;
+}
+.menu-dynamique .deconnecter:hover{
+    color: red;
+}
+
+.btn-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transform-origin: top left;
+    width: 70%;
+}
+.btn-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+.btn-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transform-origin: bottom left;
+    width: 70%;
+}
+.cacher {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.cacher.active {
+    opacity: 1;
+    visibility: visible;
+}
+.contenu-principal {
+    flex: 1;
+    position: relative;
+}
+.central {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}

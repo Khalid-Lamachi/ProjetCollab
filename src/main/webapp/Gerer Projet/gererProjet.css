@@ -1,0 +1,200 @@
+@charset "UTF-8";
+:root{
+    --bgcouleur:#f5f5f5;
+    --box-shadow:0 4px 8px rgba(0, 0, 0, 0.1);
+    --titre-couleur:#333;
+    --couleur-primaire: #3498db;
+    --couleur-secondaire: #34495e;
+    --bg-foncée: #f8f9fa;
+    --couleur-btn: #27ae60;
+}
+*{
+    padding:0;margin:0;box-sizing: border-box;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: var(--bgcouleur);
+    padding: 20px;
+    line-height: 1.6;
+    color: var(--titre-couleur);
+    padding-bottom: 15px;
+}
+.conteneur {
+    max-width: 90%;
+    margin:10px auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--couleur-primaire);
+    color: white;
+}
+.titre-projet {
+    font-size: 24px;
+    font-weight: 700;
+}
+section {
+    padding: 20px;
+}
+.titre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    position: relative;
+    color: var(--primary-color);
+}
+.titre::after{
+    content:'';
+    position:absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 90px;
+    background-color: var(--couleur-primaire);
+}
+.boutton {
+    border: none;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    color:white;
+    background-color: var(--couleur-btn);
+}
+.boutton:hover{
+    background-color: #219150;
+    transform: translateY(-2px);
+}
+.boutton.supprimer {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+.boutton.supprimer:hover {
+    background-color: #c0392b;
+    transform: none;
+}
+.deposer{
+    background-color: var(--couleur-primaire);
+}
+.deposer:hover{
+    background-color: #3380b3;
+}
+img{
+    width:15px;height:15px;
+}
+
+.element {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f6f7;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    transition: all 0.5s ease;
+}
+.element:hover {
+    transform: translateX(1px);
+    box-shadow: var(--box-shadow);
+}
+.nom-element {
+    font-weight: 700;
+    color: var(--couleur-secondaire);
+}
+.statut {
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin: 0  0 0 10px;
+}
+.valeur{
+    font-weight: 600;
+}
+.retour {
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #003366;;
+}
+.liste-tache {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #f4f6f7;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    transition: all 0.5s ease;
+}
+.liste-tache .element-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.element-header .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.description-tache {
+    border-radius: 6px;
+    padding: 5px;
+    line-height: 1.2;
+    margin-top: 10px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #444;
+    background-color: #fdfdfd;
+    border-left: 4px solid var(--couleur-primaire);
+}
+.btn-retour {
+    display: inline-block;
+    background-color: var(--couleur-primaire);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+.btn-retour:hover {
+    background-color: #2980b9;
+}
+a.depot{
+	font-size:1rem;
+	text-decoration:none;
+	color: var(--couleur-primaire);
+    transition: color 0.3s;
+}
+.depot:hover{
+    border-bottom: 2px solid var(--couleur-secondaire);
+}

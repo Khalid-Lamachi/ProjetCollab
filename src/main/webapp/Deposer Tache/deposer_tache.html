@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Déposer une tâche</title>
+  <link rel="stylesheet" href="deposer tache.css">
+</head>
+<body>
+  <div class="conteneur">
+    <h1>Déposer une Tâche</h1>
+    <form id="depoTache">
+	  
+	  <div class="depos">
+		<label>Déposer la tâche: </label>
+		<div class="formats">
+            <strong>Formats acceptés:</strong> PDF (.pdf), Images (.jpg, .jpeg, .png) - Taille max: 10MB par fichier
+        </div>
+		<div class="doc">
+		<p><strong>Choisir ou glisser un fichier</strong></p><br>
+		<input type="file" id="fileTache" name="fileTache" accept=".pdf, .png, .jpg, .jpeg">
+		</div>
+	  </div>
+	  
+	  <div class="bouttons">
+		<a href="../Gérer projet/Gérer projet.html" class="annuler">Annuler</a>
+		<button type="submit" class="deposer">Déposer</button>
+	  </div>
+    </form>
+  </div>
+</body>
+</html>

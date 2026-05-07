@@ -1,0 +1,94 @@
+:root {
+    --couleur-primaire: #1a4b84;
+    --couleur-secondaire: #3498db;
+    --light-bgcol: #f5f5f5;
+    --couleur-text: #333;
+    --light-text: #fff;
+    --border-radius: 10px;       
+}
+* {
+    box-sizing: border-box;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: var(--light-bgcol);
+    color: var(--couleur-text);
+    padding:0 20px 20px 20px;;
+}
+.conteneur {
+    display: flex;
+    flex-direction: column;
+    padding:0;
+}
+.projets{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.Projet {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+h1 {
+    text-align: left;
+    color: var(--couleur-text);
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    position: relative;
+}
+h1::after {
+    content:'';
+    position:absolute;
+    bottom: 0;
+    left: 0%;
+    height: 5px;
+    width: 20%;
+    background-color: var(--couleur-secondaire);
+}
+.en-tete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+}
+.titre {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--couleur-text);
+}
+.btn {
+    background-color: var(--couleur-secondaire);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+.infos {
+    margin-top: 20px;
+}
+.detail {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+.nom-detail {
+    font-weight: bold;
+    color: #555;
+}
+.valeur-detail {
+    color: #333;
+}
